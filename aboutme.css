@@ -1,0 +1,262 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Montserrat", Arial, sans-serif;
+    display: flex;
+    background: #F8F9FA;
+}
+a{
+    text-decoration: none;
+}
+#div1{
+    padding-top: 40px;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    width: 29%;
+    height: 100%;
+    background: #F5F5F5;
+}
+.nome{
+    font-weight: 800;
+}
+.p{
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#nome{
+    color: black;
+    font-size: 20px;
+    font-weight: 700;
+    padding-top: 20px;
+    margin-bottom: 40px;
+}
+#div1 a{
+    color: rgba(0, 0, 0, 0.7);
+    border-bottom: 2px solid transparent;
+    transition: 0.4s ease;
+}
+#div1 a:hover{
+    border-bottom: 2px solid black;
+    transition: 0.4s ease;
+    color: black;
+}
+#author1{
+    height: 160px;
+    width: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#news{
+    padding-top: 40%;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+#email{
+    height: 52px;
+    width: 224px;
+    border: 1px solid #d9d9d9;
+    padding-left: 10px;
+}
+#div1>p{
+    padding-bottom: 20px;
+}
+#sec1{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+#imgcarrossel{
+    height: 70vh;
+    width:50%;
+    object-fit: cover;
+}
+#div2{
+    padding-top: 10%;
+    letter-spacing: 1px;
+    width: 50%;
+}
+#louie{
+    font-size: 70px;
+    color: #ededed;
+    z-index: -1;
+    font-weight: 900;
+}
+#hello{
+    font-size: 24px;
+    color: #bfbfbf;
+    font-weight: 400;
+}
+#div21{
+    padding-left: 50px;
+    position: relative;
+    top: -110px;
+}
+#textin{
+    font-size: 40px;
+}
+#textozin{
+    color: #999999;
+    font: 16px "Poppins", Arial, sans-serif;
+    line-height: 2;
+    width: 90%;
+}
+#assignature{
+    padding-top: 20px;
+    font-size: 40px;
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-weight: 200;
+}
+#redessociais{
+    padding-top: 40px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+#brancotwitter,
+#brancofacebook,
+#brancoinstagram{
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#twitter,
+#facebook,
+#instagram{
+    width: 24px;
+}
+#blackdoblack{
+    background: #212121;
+    width: 100%;
+    height: 200px;
+    margin-top: -63px;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+#blackdoblack p{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+#p1a,
+#p1{
+    color: #ccb78f;
+    font-size: 40px;
+}
+#p2a,
+#p2{
+    color: #d9d9d9;
+    font-size: 20px;
+}
+#instagramimgefollow{
+    background: #ffffffff;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#follow{
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 3px;
+    font-size: 10px;
+    font-weight: 700; 
+}
+#instagramimg{
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-top: 40px;
+    display: flex;
+}
+#instagramimg img{
+    width: 20%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+#instagramimg img:hover{
+    transform: scale(1.5);
+    transition: 0.4s ease;
+}
+#rodape{
+    background: #242423;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+#ul1{
+    margin-left: 10%;
+}
+#rodape ul{
+    margin-top: 7%;
+    margin-bottom: 60px;
+    list-style-type: none;
+    margin-right: 5%;
+}
+#rodape ul h2{
+    color: white;
+    font-size: 16px;
+    margin-bottom: 40px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+#rodape ul li{
+    color: white;
+}
+#imgs6{
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+}
+#imgs6 img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+}
+#ul2 li{
+    display: flex;
+    justify-content: space-between;
+    width: 270px;
+    padding: 12px 0;
+}
+.sublinhado{
+    border-bottom: 1px solid #3A3A39;
+}
+#rodape ul li{
+    color: #929291;
+}
+#endereço,
+#telefone,
+#envelope{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    align-items: center;
+}
+#endereçoimg svg,
+#telefoneimg svg,
+#envelopeimg svg{
+    width: 40px;
+    margin-right: 10px;
+}
+#ul3 li{
+    width: 270px;
+    font-size: 14px;
+}
+#copyright{
+    margin-left: 8%;
+    margin-bottom: 120px;
+    color: #929291;
+}
